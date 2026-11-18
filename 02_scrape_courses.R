@@ -1,3 +1,4 @@
+
 #-------------------------------------------------------------------------------
 # BAMF Integration Course Finder with Interactive Leaflet Map
 #-------------------------------------------------------------------------------
@@ -147,6 +148,8 @@ for (i in seq_along(coord_list)) {
   
   message(sprintf("Listing %d/%d (%.1f%%)",
                   i, length(coord_list), i/length(coord_list)*100))
+
+  Sys.sleep(1)  # Pause von 1 Sekunde zwischen den Anfragen
 }
 
 # bind into one data.frame
